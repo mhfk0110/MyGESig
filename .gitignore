@@ -1,0 +1,11 @@
+# R project user/session files
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# Ignore large data and result directories
+Results/
+Sessions/
+Data/Processed_dataset/
+
