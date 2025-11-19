@@ -18,6 +18,7 @@
 # 1. Set working directory
 rm(list = ls())    # Clear all variables in the environment
 gc()    # Garbage cleaning
+set.seed(1)
 
 # 2. Set preferrables
 options(scipen = 6, digits = 4)    # view outputs in non-scientific notation
